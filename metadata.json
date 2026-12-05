@@ -1,0 +1,6 @@
+{
+  "name": "Paint Petal Studio",
+  "description": "Handcrafted art studio with custom fridge magnets, painted keychains, original paintings, and direct WhatsApp order confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

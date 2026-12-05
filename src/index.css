@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FFFDF9;
+    --bg-accent: #FAF3E0;
+    --primary-rose: #C86D82;
+    --secondary-navy: #1B2B4C;
+    --sage-green: #5B7051;
+    --soft-gold: #D4AF37;
+    --text-dark: #2B2B2B;
+  }
+
+  body {
+    font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    background-image: 
+      radial-gradient(circle at 10% 20%, rgba(200, 109, 130, 0.05) 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, rgba(91, 112, 81, 0.05) 0%, transparent 40%);
+    background-attachment: fixed;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-caveat {
+  font-family: 'Caveat', cursive;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2CEB9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C86D82;
+}
